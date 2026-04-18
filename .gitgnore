@@ -1,0 +1,30 @@
+# ESP-IDF build artifacts
+**/build/
+**/managed_components/
+**/dependencies.lock
+
+# SDK config
+sdkconfig.old
+sdkconfig.defaults
+sdkconfig.defaults.*
+
+# Binarios y logs
+*.bin
+*.elf
+*.map
+*.dis
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
